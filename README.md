@@ -3,8 +3,8 @@
 A premium **insurance management** web app for both **Customers** and **Admins**, built with a luxury, secure-vault UI. Compare policies, manage claims, track payments, and run operational analytics—all in one dashboard.
 
 <div align="center">
+<img width="1911" height="773" alt="Screenshot 2026-05-25 215930" src="https://github.com/user-attachments/assets/9bf74bb1-474d-4cb6-8b11-debb1e56bc79" />
 
-![AuraTrust Preview](https://via.placeholder.com/1200x520.png?text=AuraTrust+Dashboard+Preview)
 
 </div>
 
